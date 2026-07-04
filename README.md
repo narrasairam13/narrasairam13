@@ -11,9 +11,10 @@ Hi there, I'm Narra Sairam <br><br>MCA Graduate from Vaagdevi Engineering Colleg
 ![](https://github-readme-stats.shion.dev/api?username=sairamnarra&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=sairamnarra&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=sairamnarra&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-## 📈 Contribution Graph
+## 📈 GitHub Contribution Graph
 
-[![Sairam's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=narrasairam13&theme=github-compact)](https://github.com/narrasairam13)
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=narrasairam13&theme=github-compact)](https://github.com/narrasairam13)
+
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
